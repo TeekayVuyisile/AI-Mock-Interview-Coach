@@ -3,7 +3,15 @@
 An AI-powered interview simulator that uses the **Google Gemini API** and the **Web Speech API** to run a realistic, voice-driven mock interview. Upload your CV and a job description, answer tailored questions out loud, and get a scored evaluation of your performance.
 An AI-powered interview simulator that uses the **Gemini API** and **Web Speech API** to provide a realistic, voice-driven mock interview experience to prepare for future job opportunities.
 
-![Landing page](docs/screenshots/landing.png)
+## Demo
+
+A 70-second walkthrough of a full mock interview, from CV upload to the feedback dashboard.
+
+[![Demo of AI Mock Interview Coach](docs/demo/demo.gif)](docs/demo/demo.mp4)
+
+[Download the full-quality MP4](docs/demo/demo.mp4)
+
+> The demo shows the real app UI. To keep it repeatable, the spoken answers and AI responses were scripted sample data instead of a live microphone and live Gemini calls.
 
 ## Key Features
 
@@ -19,6 +27,8 @@ An AI-powered interview simulator that uses the **Gemini API** and **Web Speech 
 ## Screenshots
 
 > The interview and results screens depend on live speech recognition and a Gemini API call, so these screenshots were captured from the real UI using sample interview data.
+
+![Landing page](docs/screenshots/landing.png)
 
 | Interview setup | Live voice interview |
 | --- | --- |
